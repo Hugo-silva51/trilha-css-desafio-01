@@ -1,0 +1,162 @@
+@import url(reset.css);
+
+body {
+    background-color: black;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #33abdb;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+
+p {
+    color: white;
+}
+
+section {
+    margin: 100px auto;
+}
+
+
+.banner {
+    background: linear-gradient(rgba(0, 0, 0, .6), rgba(49, 168, 221, .2), rgba(0, 0, 0, .6)), url(./src/assests/images/banner.png);
+    height: 600px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 16px;
+    border-bottom: 1px solid #33a8db80;
+
+}
+
+.banner .banner-content {
+    color: white;
+    margin: auto;
+    text-align: center;
+    width: 600px;
+}
+
+.banner h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: transparent;
+    background-clip: text;
+    background: -webkit-linear-gradient(#33abdb, #1472b7);
+    -webkit-background-clip: text;
+}
+
+.banner p {
+    font-size: 1.25rem;
+    margin: 16px 0;
+}
+
+.banner .logo {
+    background-color: rgba(0, 0, 0, .4);
+    width: 260px;
+    height: 260px;
+    margin: auto;
+    border-radius: 50%;
+    padding: 24px 0;
+    margin-bottom: 16px;
+}
+
+.banner .logo img {
+    margin: auto;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.banner .banner-content button {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 16px 32px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    background-color: transparent;
+    border-image: linear-gradient(#3ba1cd, #1572b7);
+    border-image-slice: 10;
+    border-radius: 30px;
+}
+.banner .banner-content button a {
+    text-decoration: none;
+       color: #33abdb; 
+}
+#course-content {
+    width: 530px;
+    text-align: center;
+
+}
+
+#course-content .modules-list {
+    margin: 24px 0;
+}
+
+#course-content .modules-list .module {
+    color: white;
+    padding: 16px;
+    width: 530px;
+    background-color: #252525;
+    margin: 0 auto 24px;
+    border: 1px solid #33abdb;
+    border-radius: 100px;
+    box-shadow: inset -6px 5px 5px rgba(0, 0, 0, .7);
+}
+
+#course-content .modules-list .module span {
+    color: #33abdb;
+}
+
+#transform-world {
+    background-image: url(./src/assests/images/woman-code.png);
+    height: 560px;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 200px;
+    border-top: 1px solid #33abdb;
+    border-bottom: 1px solid #33abdb;
+}
+
+#transform-world p {
+    font-size: 2.5rem;
+    text-transform: lowercase;
+    font-weight: 900;
+    max-width: 250px;
+    text-shadow: 3px 5px #33abdb;
+}
+
+#profissional-challenges {
+    text-align: center;
+    width: 659px;
+}
+
+#profissional-challenges {
+    width: 750px;
+    text-align: center;
+}
+
+#profissional-challenges img {
+    margin: 32px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 50px 0;
+}
+
+footer .dio-logo {
+    width: 300px;
+}
+
+footer a {
+    color: #33abdb;
+    font-weight: bold;
+    margin-left: 3px;
+    margin-right: 3px;
+    text-decoration: none;
+}
